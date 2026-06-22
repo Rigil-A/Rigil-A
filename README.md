@@ -2,7 +2,7 @@
 
 ### 🚀 About Me
 - 🎓 **Education:** Fourth-year Cybersecurity Student at UIT-HCMVNU (Expected Graduation: 2027).
-- 🎯 **Focus Areas:** Offensive Security (Pentesting, Lateral Movement), Malware Analysis (Reverse Engineering with Ghidra), and Detection Engineering (Snort, SIEM).
+- 🎯 **Focus Areas:** Offensive Security (Pentesting, AD Security), Malware Analysis (Reverse Engineering with Ghidra), and Detection Engineering (Snort, SIEM).
 - 🧠 **Current Learning/Research:** Deep diving into Active Directory attack vectors, C2 frameworks, and writing custom detection rules for emerging threats.
 - 💬 **Ask me about:** Penetration testing, malware dropper analysis, or how to setup a vulnerable AD lab.
 - 📫 **How to reach me:** Email: dangkhoile2005@gmail.com or via LinkedIn: https://linkedin.com/in/dang-khoi-le-b0a617418/.
